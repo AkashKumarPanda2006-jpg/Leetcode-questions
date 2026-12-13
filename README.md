@@ -712,4 +712,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
