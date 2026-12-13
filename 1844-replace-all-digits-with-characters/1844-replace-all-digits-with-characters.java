@@ -5,14 +5,14 @@ class Solution {
 
         for (int i = 1; i < arr.length; i += 2) {
 
-            // Convert digit into integer
+            // digit -> integer
             char digit = arr[i];
             int num = digit - '0';
 
-            // Shift the previous character
+            // Shift
             char newChar = (char)(arr[i - 1] + num);
 
-            // Store the result
+            // Store 
             arr[i] = newChar;
         }   
 
