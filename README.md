@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Floyd's Cycle Finding Algorithm
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2974-minimum-number-game](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2974-minimum-number-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -472,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -671,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkashKumarPanda2006-jpg/Leetcode-questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
